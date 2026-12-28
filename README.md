@@ -1,11 +1,10 @@
 # ANTSDR E310 OpenWiFi 설치 및 단말기 연결 가이드
 
-> **대상:** ANTSDR **E310 (기존 모델, E310v2 아님)** / VMware Ubuntu / SD카드 32GB  
+> **대상:** ANTSDR **E310 (기존 모델)** / VMware Ubuntu / SD카드 32GB / PuTTY
 > **목표:** 처음 사용하는 연구원도 SD카드 이미지 설치 → E310 부팅 → OpenWiFi AP 실행 → STA 접속 및 통신 확인까지 재현할 수 있도록 정리합니다.
 
 ## 시작하기 전
 
-- 이 문서는 **실험 절차 매뉴얼**입니다. 실제 결과 캡처가 없는 부분은 성공을 보장하거나 완료한 것으로 표기하지 않습니다.
 - OpenWiFi 이미지: `openwifi-1.5.0-shahecheng.img.xz` (우리 실험에서 사용한 버전). 이미지를 GitHub에 재업로드하지 않고 [OpenWiFi 공식 프로젝트](https://github.com/open-sdr/openwifi#download-img-and-quick-start)의 다운로드 링크를 사용하세요.
 - 호스트: Windows + VMware Ubuntu, 공유폴더 `/mnt/hgfs/openWiFi` (하위 `01_Firmware`, `00_SD_Backup`).
 - **주의: SD카드 플래싱 명령 `dd`는 선택한 디스크의 기존 내용을 삭제합니다. 반드시 `lsblk`로 실제 장치를 확인하세요. 예시 `/dev/sdb`를 무조건 복사하지 마세요.**
